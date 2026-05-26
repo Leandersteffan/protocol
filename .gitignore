@@ -1,0 +1,10 @@
+node_modules
+dist
+out
+.eslintcache
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated when building icons (icon.ico / resources copies are committed)
+build/icon-square.png
